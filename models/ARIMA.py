@@ -93,9 +93,9 @@ print(f"Archivo exportado: {out_path}")
 print(out.tail(15).to_string(index=False))
 
 
-#exportar todos los datos, a un archivo .html
+"""#exportar todos los datos, a un archivo .html
 DASHBOARD_DIR = BASE_DIR.parent / "dashboards/HTML"
-DASHBOARD_DIR.mkdir(parents=True, exist_ok=True)
+DASHBOARD_DIR.mkdir(parents=True, exist_ok=True)"""
 
 fig = go.Figure()
 
@@ -139,7 +139,7 @@ fig.update_layout(
 )
 
 # - EXPORTAR EL ARCHIVO A FORMATO .html
-html_path = DASHBOARD_DIR / "arima_forecast.html"
+r"""html_path = DASHBOARD_DIR / "arima_forecast.html"
 fig.write_html(html_path)
 print(f"Gráfico exportado a: {html_path}")
 
@@ -150,6 +150,6 @@ try:
     shutil.copy(html_path, redohis_output)
     print(f"Gráfico también exportado a: {redohis_output}")
 except FileNotFoundError:
-    print(f"No se pudo copiar a REDOHIS porque la ruta no existe: {redohis_output.parent}")
+    print(f"No se pudo copiar a REDOHIS porque la ruta no existe: {redohis_output.parent}")"""
 
 fig.show()
