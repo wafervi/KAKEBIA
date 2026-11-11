@@ -1,5 +1,5 @@
 outs:
-- md5: 2d163fe408281377cb4fdb20c05e3629
-  size: 571
+- md5: 5b19a4747f1ca79ee0a7f4d72cf1f81d
+  size: 599
   hash: md5
   path: kakebo_merged.csv
