@@ -7,12 +7,6 @@
 <img width="1893" height="859" alt="Captura de pantalla 2026-09-09 131017" src="https://github.com/user-attachments/assets/c6887179-f109-4061-8850-63b238b73884" />
 
 
-## Dashboard de los datos integrados en el aplicativo [REDOHIS](https://github.com/wafervi/REDOHIS)
-
-<img width="1280" height="698" alt="1772750799285" src="https://github.com/user-attachments/assets/94027dbf-6fd4-406f-a677-3314f770a8ff" />
-
-
-
 -------------------------------------------------------------------------------------------------
 ## **About project**
 
