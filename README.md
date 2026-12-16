@@ -20,8 +20,8 @@ EN: Data science and analytics project to structure monthly expenses in CSV and 
 
 ### **Frameworks** 
 - VSCode
+- Streamlit
 - OpenAI GPT (APIKEY)
-- PowerBI
 - Jupyter Notebook
 - Git
 - Data Version Control (DVC)
