@@ -82,6 +82,7 @@ kakebo_2025 = pd.read_csv("data/processed/kakebo2025_wrangled.csv", sep=";")
 kakebo_2026 = pd.read_excel("data/raw/KAKEBO2026.xlsx", sheet_name="KAKEBO 2026")
 kakebo_2026 = kakebo_2026[(kakebo_2026 != 0).all(axis=1)]
 
+#De la linea 86 a la linea 91 se deben concatenar los dataframes por años, a medida que estos se vayan creando
 kakebo_merged = pd.merge(kakebo_2025, kakebo_2026, on="MES", how="outer", suffixes=("_2025", "_2026"))
 kakebo_2025['año'] = 2025
 kakebo_2026['año'] = 2026
